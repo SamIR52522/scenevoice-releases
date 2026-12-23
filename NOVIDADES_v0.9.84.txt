@@ -1,0 +1,105 @@
+================================================================================
+          SCENEVOICE STUDIO v0.9.84 — NOTAS OFICIAIS DE LANÇAMENTO
+   Modo Festa, Central de Clipes, Novo Hub da Cabine & Interface Renovada
+================================================================================
+
+A v0.9.84 traz uma grande evolução na experiência de dublar sozinho ou com
+amigos: chega o novo Modo Festa (Noite de Dublagem), a Central de Clipes da
+Comunidade, o Hub da Cabine em formato visual de cards, a interface nova como
+padrão (com tema escuro), importação de voz e instrumental já separados e uma
+série de melhorias para deixar o programa mais nítido e sem travamentos.
+
+--------------------------------------------------------------------------------
+DESTAQUES DA VERSÃO v0.9.84
+--------------------------------------------------------------------------------
+
+1. MODO FESTA (NOITE DE DUBLAGEM) — NO PC E NO NAVEGADOR
+   - Substitui o antigo Modo Batalha por uma experiência completa para dublar
+     em grupo com amigos.
+   - Escolha visual de papéis, gravação em segredo (cada participante dubla
+     suas falas sem dar spoiler), estreia sincronizada com reações ao vivo,
+     votação e pódio final — com opção de aplicar os takes direto na timeline
+     ou salvar o vídeo da estreia em MP4.
+   - O próprio Host agora pode jogar o Modo Festa direto pelo programa no PC,
+     sem precisar abrir outra janela no navegador.
+
+2. CENTRAL DE CLIPES DA COMUNIDADE & OFICINA STEAM
+   - Nova Central de Clipes para descobrir, baixar com 1 clique e publicar
+     cenas prontas (.dubpack de até 40 MB) para dublar sozinho ou jogar no
+     Modo Festa.
+   - Na edição Steam, o atalho da Oficina Steam (Workshop) aparece integrado;
+     fora da Steam, a biblioteca usa o catálogo da comunidade SceneVoice.
+
+3. NOVO HUB DA CABINE DE DUBLAGEM (LAYOUT DE CARDS)
+   - A tela inicial da Cabine ganhou cards visuais 16:9 em alta definição para
+     os papéis da cena atual e para suas Cenas Salvas.
+   - Novo painel lateral "Estúdio & Mic" com chaves rápidas de processamento
+     vocal, busca instantânea, filtros (Tudo, Papéis da cena, Minhas Cenas e
+     Faltam gravar) e alternância entre Grade e Lista.
+   - Rolagem suave corrigida (sem rastros visuais ou cortes em telas com
+     escala de 125%/150% no Windows).
+
+4. COLLAB PC, CABINE WEB & NITIDEZ GERAL DA INTERFACE
+   - Aba Collab no PC e Cabine Web de Dublagem redesenhadas no padrão visual
+     oficial do SceneVoice (mais organizadas, limpas e fáceis de usar no PC e
+     no celular).
+   - QR Codes, miniaturas e botões em alta nitidez (HiDPI), sem bordas
+     serrilhadas nem textos minúsculos.
+   - Qualidade do microfone no navegador corrigida (áudio limpo na gravação
+     web) e reprodução do vídeo completo corrigida no Collab/Modo Festa.
+
+5. INTERFACE NOVA COMO PADRÃO & TEMA ESCURO
+   - O visual do site (topo azul com o mascote) agora é a interface padrão do
+     programa (quem preferir o visual antigo pode voltar em Configurações >
+     Aparência).
+   - Tema escuro disponível em Configurações > Aparência > "Tema da interface
+     nova" (Claro ou Escuro), com tela de abertura azul atualizada.
+
+6. IMPORTAR VOZ E INSTRUMENTAL SEPARADOS & EXPORTAÇÃO DE .DUBPACK
+   - Em Importar Vídeo, marque "Já tenho a voz e o instrumental separados" e
+     escolha os dois arquivos (WAV, MP3, FLAC, OGG, M4A, AAC ou OPUS) para
+     usar diretamente no lugar da separação automática.
+   - No Editor Avançado, "+ Importar > Voz e instrumental separados" troca as
+     duas faixas da cena aberta (guardando um backup automático em
+     roformer/antes_da_troca).
+   - Na aba de exportar Dub Packs (.dubpack), agora você pode escolher em
+     qual pasta do PC deseja salvar os pacotes exportados.
+
+7. MENOS TRAVAMENTOS E MAIS LEVEZA EM PC FRACO
+   - Troca para a Cabine, abertura da aba Finale e carregamento de cenas
+     salvas movidos para segundo plano com prioridade baixa (evitando
+     congelamentos na tela ao abrir cenas ou pastas antigas).
+   - Cache de duração de vídeo, limite de miniaturas simultâneas e debounce
+     ao redimensionar o Editor Avançado.
+   - O Play do Editor não congela mais após gravar um take; a pré-mixagem
+     aguarda o vídeo/gravação terminarem e roda com prioridade baixa.
+   - Travamentos inesperados ficam registrados no relatório de suporte em
+     Configurações > Sistema > "Copiar relatório".
+
+8. CORREÇÕES E IDIOMAS
+   - Tradução completa nos 9 idiomas (PT, EN, ES, JA, FR, DE, IT, KO, ZH)
+     incluindo todas as novas telas do Modo Festa, Collab, Hub da Cabine e
+     exportação de Dub Packs.
+   - Status do rodapé em pílula colorida por estado com barra de progresso.
+   - Pack do The Choicer Voicer: falas ainda não gravadas levam apenas a voz
+     original, sem vazar a música da cena.
+   - Recortar vídeo do PC corrigido para o Python da Microsoft Store
+     (SceneVoice.bat) e painel "Propriedades da Fala" ajustado sem cortar a
+     miniatura.
+
+--------------------------------------------------------------------------------
+E TUDO O QUE VEIO NA v0.9.83:
+--------------------------------------------------------------------------------
+
+   - Mixagem de cinema em todos os projetos (com opção de alternar entre
+     Cinema e Clássico na aba Finale e nas Configurações).
+   - Efeitos sonoros (SFX) no Editor Avançado com faixa dedicada e volume por
+     efeito.
+   - Trilha 1 e Trilha 2 com um clique no Editor Avançado.
+   - Estúdio de Mangá/HQ reorganizado com Desfazer/Refazer (Ctrl+Z / Ctrl+Y).
+   - Configurações de microfone/saída de som, atalhos personalizáveis,
+     duração do pré-roll e pasta padrão dos vídeos exportados.
+   - Finale lembra o formato de exportação e o ajuste de mixagem de cada cena.
+
+--------------------------------------------------------------------------------
+Créditos de componentes e licenças em THIRD_PARTY_NOTICES.txt.

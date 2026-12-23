@@ -1,22 +1,22 @@
 {
-  "latest_version": "0.9.83",
-  "version": "0.9.83",
+  "latest_version": "0.9.84",
+  "version": "0.9.84",
   "type": "full",
-  "release_date": "2026-12-13",
-  "title": "SceneVoice v0.9.83 (Mixagem de Cinema, Efeitos Sonoros, Estúdio de HQ & Interface Beta)",
+  "release_date": "2026-12-23",
+  "title": "SceneVoice v0.9.84 (Modo Festa, Central de Clipes, Novo Hub da Cabine & Menos Travamentos)",
   "changelog": [
-    "Mixagem de cinema em todos os projetos: música e efeitos ficam inteiros nos trechos dublados, a voz original some onde tem take e a voz dublada ganha reverb natural (a mixagem antiga e a escolha de ambientação saíram)",
-    "Efeitos sonoros no Editor Avançado: importe WAV, MP3, OGG, FLAC ou M4A numa faixa de efeitos própria; o efeito toca na prévia, no Finale e na exportação",
-    "Trilha 1 e Trilha 2 com um clique: botão direito numa fala do Editor Avançado cria a mesma fala na outra trilha, para duas vozes ao mesmo tempo",
-    "Estúdio de Mangá/HQ reorganizado: páginas, página e falas lado a lado, fala editada no próprio cartão, uma cor por personagem, Desfazer/Refazer e formatos de vídeo prontos",
-    "Interface beta com o visual do site (opcional, em Configurações > Aparência)",
-    "Configurações novas: microfone e saída de som, atalhos de teclado que você pode trocar, duração do pré-roll e pasta padrão para os vídeos exportados",
-    "O Finale lembra o formato de exportação e o ajuste de mixagem de cada cena (volume da música e da voz, Atenuação Automática, Manter Falas Originais)",
-    "Desfazer e Refazer não somem mais em janela menor que a tela cheia; Restaurar Padrões volta a trilha guia para 50%; Ctrl+1 e Ctrl+2 agora funcionam"
+    "Novo Modo Festa (Noite de Dublagem) substituindo o Modo Batalha: escolha visual de papéis, gravação em segredo, estreia sincronizada com reações, votação, pódio e suporte para o Host jogar direto pelo programa no PC",
+    "Central de Clipes da Comunidade (.dubpack até 40 MB) para baixar cenas com 1 clique e publicar suas cenas fora da Steam, mantendo a Oficina Steam exclusiva da versão Steam",
+    "Novo Hub da Cabine de Dublagem em formato visual de cards 16:9 (HiDPI) com barra lateral Estúdio & Mic, filtros, busca, alternância Grade/Lista e rolagem suave sem rastros visuais",
+    "Redesign da aba Collab no PC e da Cabine Web de Dublagem, QR Codes mais nítidos (HiDPI), correção do áudio do microfone no navegador e do player de vídeo completo",
+    "Escolha da pasta de destino ao exportar Dub Packs (.dubpack)",
+    "Interface nova (visual do site) como padrão com Tema Escuro (Configurações > Aparência) e opção de importar voz e instrumental já separados",
+    "Menos travamentos na interface: abertura da Cabine, aba Finale, auto-cura de pastas, fallback DSP e miniaturas em segundo plano com prioridade baixa, além de cache de duração de vídeo e debounce no Editor Avançado",
+    "Tradução completa nos 9 idiomas para todas as telas novas, status do rodapé em pílula com progresso e correções no Editor e em packs legados"
   ],
-  "download_url": "https://github.com/SamIR52522/scenevoice-releases/releases/download/v0.9.83/SceneVoice_v0.9.83_update.zip",
-  "sha256": "57997a99dd13941fccbcc23699fa6a0bec72a21349b547365a8998fedf7818d9",
-  "file_size_mb": 566.71,
-  "file_size_kb": 580308.5,
+  "download_url": "https://github.com/SamIR52522/scenevoice-releases/releases/download/v0.9.84/SceneVoice_v0.9.84_update.zip",
+  "sha256": "beee6b3b5a264b817531e22a2d0cbccb4d42991267fddaa9409e4601f302d2a5",
+  "file_size_mb": 590.19,
+  "file_size_kb": 604352.7,
   "is_critical": false
 }
